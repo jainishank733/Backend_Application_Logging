@@ -1,0 +1,36 @@
+2025-10-08T16:48:56.267+05:30  INFO 6496 --- [BackendProjectApplication] [main] com.backend.BackendProjectApplication    : Starting BackendProjectApplication using Java 17.0.12 with PID 6496 (E:\Doc\Study Documents\Java Fullstack\SpringBoot Material\SpringBoot Material\Project\Logging\Backend_Application_Project\target\classes started by Lenovo in E:\Doc\Study Documents\Java Fullstack\SpringBoot Material\SpringBoot Material\Project\Logging\Backend_Application_Project)
+2025-10-08T16:48:56.270+05:30 DEBUG 6496 --- [BackendProjectApplication] [main] com.backend.BackendProjectApplication    : Running with Spring Boot v3.5.6, Spring v6.2.11
+2025-10-08T16:48:56.272+05:30  INFO 6496 --- [BackendProjectApplication] [main] com.backend.BackendProjectApplication    : No active profile set, falling back to 1 default profile: "default"
+2025-10-08T16:48:57.491+05:30  INFO 6496 --- [BackendProjectApplication] [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8080 (http)
+2025-10-08T16:48:57.507+05:30  INFO 6496 --- [BackendProjectApplication] [main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2025-10-08T16:48:57.507+05:30  INFO 6496 --- [BackendProjectApplication] [main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.46]
+2025-10-08T16:48:57.565+05:30  INFO 6496 --- [BackendProjectApplication] [main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2025-10-08T16:48:57.566+05:30  INFO 6496 --- [BackendProjectApplication] [main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 1236 ms
+2025-10-08T16:48:58.072+05:30  INFO 6496 --- [BackendProjectApplication] [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 8080 (http) with context path '/'
+2025-10-08T16:48:58.085+05:30  INFO 6496 --- [BackendProjectApplication] [main] com.backend.BackendProjectApplication    : Started BackendProjectApplication in 2.48 seconds (process running for 2.872)
+2025-10-08T16:49:21.894+05:30  INFO 6496 --- [BackendProjectApplication] [http-nio-8080-exec-2] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2025-10-08T16:49:21.895+05:30  INFO 6496 --- [BackendProjectApplication] [http-nio-8080-exec-2] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2025-10-08T16:49:21.896+05:30  INFO 6496 --- [BackendProjectApplication] [http-nio-8080-exec-2] o.s.web.servlet.DispatcherServlet        : Completed initialization in 1 ms
+2025-10-08T16:49:21.952+05:30  INFO 6496 --- [BackendProjectApplication] [http-nio-8080-exec-2] com.backend.controllers.HomeController   : This is api calling durgesh
+2025-10-08T16:49:21.954+05:30 DEBUG 6496 --- [BackendProjectApplication] [http-nio-8080-exec-2] com.backend.controllers.HomeController   : This is debug message durgesh
+2025-10-08T16:49:21.955+05:30 ERROR 6496 --- [BackendProjectApplication] [http-nio-8080-exec-2] com.backend.controllers.HomeController   : This is error message durgesh
+2025-10-08T16:49:21.960+05:30  WARN 6496 --- [BackendProjectApplication] [http-nio-8080-exec-2] com.backend.controllers.HomeController   : This is warn message durgesh
+2025-10-08T16:49:21.961+05:30 TRACE 6496 --- [BackendProjectApplication] [http-nio-8080-exec-2] com.backend.controllers.HomeController   : This is trace message durgesh
+2025-10-08T16:51:18.636+05:30  INFO 28392 --- [BackendProjectApplication] [main] com.backend.BackendProjectApplication    : Starting BackendProjectApplication using Java 17.0.12 with PID 28392 (E:\Doc\Study Documents\Java Fullstack\SpringBoot Material\SpringBoot Material\Project\Logging\Backend_Application_Project\target\classes started by Lenovo in E:\Doc\Study Documents\Java Fullstack\SpringBoot Material\SpringBoot Material\Project\Logging\Backend_Application_Project)
+2025-10-08T16:51:18.641+05:30 DEBUG 28392 --- [BackendProjectApplication] [main] com.backend.BackendProjectApplication    : Running with Spring Boot v3.5.6, Spring v6.2.11
+2025-10-08T16:51:18.643+05:30  INFO 28392 --- [BackendProjectApplication] [main] com.backend.BackendProjectApplication    : No active profile set, falling back to 1 default profile: "default"
+2025-10-08T16:51:19.868+05:30  INFO 28392 --- [BackendProjectApplication] [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8080 (http)
+2025-10-08T16:51:19.884+05:30  INFO 28392 --- [BackendProjectApplication] [main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2025-10-08T16:51:19.884+05:30  INFO 28392 --- [BackendProjectApplication] [main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.46]
+2025-10-08T16:51:19.959+05:30  INFO 28392 --- [BackendProjectApplication] [main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2025-10-08T16:51:19.959+05:30  INFO 28392 --- [BackendProjectApplication] [main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 1258 ms
+2025-10-08T16:51:20.478+05:30  INFO 28392 --- [BackendProjectApplication] [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 8080 (http) with context path '/'
+2025-10-08T16:51:20.492+05:30  INFO 28392 --- [BackendProjectApplication] [main] com.backend.BackendProjectApplication    : Started BackendProjectApplication in 2.53 seconds (process running for 2.915)
+2025-10-08T16:51:23.199+05:30  INFO 28392 --- [BackendProjectApplication] [http-nio-8080-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2025-10-08T16:51:23.200+05:30  INFO 28392 --- [BackendProjectApplication] [http-nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2025-10-08T16:51:23.202+05:30  INFO 28392 --- [BackendProjectApplication] [http-nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 1 ms
+2025-10-08T16:51:23.268+05:30  INFO 28392 --- [BackendProjectApplication] [http-nio-8080-exec-1] com.backend.controllers.HomeController   : This is api calling durgesh
+2025-10-08T16:51:23.270+05:30 DEBUG 28392 --- [BackendProjectApplication] [http-nio-8080-exec-1] com.backend.controllers.HomeController   : This is debug message durgesh
+2025-10-08T16:51:23.270+05:30 ERROR 28392 --- [BackendProjectApplication] [http-nio-8080-exec-1] com.backend.controllers.HomeController   : This is error message durgesh
+2025-10-08T16:51:23.270+05:30  WARN 28392 --- [BackendProjectApplication] [http-nio-8080-exec-1] com.backend.controllers.HomeController   : This is warn message durgesh
+2025-10-08T16:51:23.271+05:30 TRACE 28392 --- [BackendProjectApplication] [http-nio-8080-exec-1] com.backend.controllers.HomeController   : This is trace message durgesh
